@@ -4,7 +4,7 @@
 
 #### Ключевые проекты и инженерные решения
 
-1. **[Transit Route TTS Pipeline](https://github.com/BlameTC86/transit-route-tts-pipeline)** — автоматизированный конвейер валидации и подготовки маршрутных данных (OSRM / Silero TTS) для бортовых автоинформаторов и маршрутных систем с [интерактивным веб-эмулятором маршрута](https://blametc86.github.io/transit-route-tts-pipeline/web-emulator/).
+1. **[Transit Route TTS Pipeline](https://github.com/BlameTC86/transit-route-tts-pipeline)** — автоматизированный конвейер валидации и подготовки маршрутных данных (OSRM / Silero TTS) для бортовых автоинформаторов и маршрутных систем.
 2. **[Fleet Wi-Fi 6 Offload Architecture](https://github.com/BlameTC86/fleet-wifi6-offload-architecture)** — архитектурный проект и техническое задание (System Design & RFP) на развертывание беспроводной инфраструктуры Wi-Fi 6 и СХД RAID 5 для автоматической ночной выгрузки видеоархивов с бортовых регистраторов 157 единиц транспорта.
 3. **[Automation & Diagnostics Tools](https://github.com/BlameTC86/sysadmin-automation-tools)** — набор утилит на Python и Windows Batch для тестирования матриц светодиодных LED-табло, безопасного развертывания медиаконтента на SD-носители, сетевой диагностики и инкрементального резервного копирования.
 
