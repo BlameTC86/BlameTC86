@@ -1,16 +1,15 @@
-## Hi there 👋
+### Ведущий инженер-электроник (12 разряд)
 
-<!--
-**BlameTC86/BlameTC86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Специализируюсь на эксплуатации, диагностике и модернизации бортовых электронных систем, светодиодных маршрутных табло, комплексов видеонаблюдения и сетевой инфраструктуры. Разрабатываю программные инструменты для автоматизации обслуживания оборудования и проектирую архитектуру сбора данных с подвижного состава.
 
-Here are some ideas to get you started:
+#### Ключевые проекты и инженерные решения
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+1. **[Transit Route TTS Pipeline](https://github.com/BlameTC86/transit-route-tts-pipeline)** — автоматизированный конвейер валидации и подготовки маршрутных данных (OSRM / Silero TTS) для бортовых автоинформаторов и маршрутных систем с [интерактивным веб-эмулятором маршрута](https://blametc86.github.io/transit-route-tts-pipeline/web-emulator/).
+2. **[Fleet Wi-Fi 6 Offload Architecture](https://github.com/BlameTC86/fleet-wifi6-offload-architecture)** — архитектурный проект и техническое задание (System Design & RFP) на развертывание беспроводной инфраструктуры Wi-Fi 6 и СХД RAID 5 для автоматической ночной выгрузки видеоархивов с бортовых регистраторов 157 единиц транспорта.
+3. **[Automation & Diagnostics Tools](https://github.com/BlameTC86/sysadmin-automation-tools)** — набор утилит на Python и Windows Batch для тестирования матриц светодиодных LED-табло, безопасного развертывания медиаконтента на SD-носители, сетевой диагностики и инкрементального резервного копирования.
+
+
+#### Основные компетенции и стек
+* **Электроника и бортовые системы:** диагностика и обслуживание бортового оборудования ТС, светодиодных табло (LED), систем видеонаблюдения и автоинформаторов
+* **Сети и хранение данных:** проектирование промышленных сетей Wi-Fi 6, TCP/IP, VLAN, расчет и настройка СХД (RAID 5, Storage Spaces / ZFS), контроль целостности данных (SHA-256)
+* **Автоматизация и ПО:** Python (стандартная библиотека, pandas), Windows Batch (CMD), диагностика ОС Windows, Git
